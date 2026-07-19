@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="Palli Rong offers premium clothing, farming accessories, pet products, and food in one trusted place." />
+    <title>Palli Rong</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body data-page="home">
+    <header class="site-header">
+      <nav class="navbar container">
+        <a href="index.html" class="logo">Palli Rong <span class="site-domain">pallirong.com</span></a>
+        <button class="menu-toggle" aria-label="Toggle navigation">
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+        <div class="nav-links">
+          <a href="index.html">Home</a>
+          <a href="clothing.html">Clothing</a>
+          <a href="farming.html">Farming</a>
+          <a href="pets.html">Pets</a>
+          <a href="foods.html">Foods</a>
+        </div>
+      </nav>
+    </header>
+
+    <main id="home">
+      <section class="hero hero-home">
+        <div class="hero-overlay"></div>
+        <div class="container hero-content reveal">
+          <div class="hero-text">
+            <p class="eyebrow">Premium essentials for modern living</p>
+            <h1>Welcome to Palli Rong</h1>
+            <p class="subtitle">Shop trusted clothing, farming gear, pet care essentials, and fresh food products in one refined marketplace.</p>
+            <a href="#categories" class="btn btn-primary">Explore Categories</a>
+          </div>
+        </div>
+      </section>
+
+      <section id="categories" class="section container reveal">
+        <div class="section-heading">
+          <p class="eyebrow">Shop by category</p>
+          <h2>Choose the collection that fits your lifestyle</h2>
+        </div>
+        <div class="category-grid">
+          <a class="card category-card" href="clothing.html">
+            <div class="icon-wrap">👕</div>
+            <h3>Clothing</h3>
+            <p>Modern everyday wear with premium comfort and polished style.</p>
+          </a>
+          <a class="card category-card" href="farming.html">
+            <div class="icon-wrap">🚜</div>
+            <h3>Farming Accessories</h3>
+            <p>Reliable field tools crafted to make day-to-day work smoother.</p>
+          </a>
+          <a class="card category-card" href="pets.html">
+            <div class="icon-wrap">🐾</div>
+            <h3>Pet Products</h3>
+            <p>Comfort, care, and fun essentials for happy, healthy pets.</p>
+          </a>
+          <a class="card category-card" href="foods.html">
+            <div class="icon-wrap">🥫</div>
+            <h3>Food Products</h3>
+            <p>Fresh and carefully selected pantry staples for your home.</p>
+          </a>
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <div class="container">
+        <p>© 2026 Palli Rong · pallirong.com</p>
+      </div>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>
+        <form id="orderForm">
+          <p class="form-status" id="formStatus"></p>
+          <label>
+            Full Name
+            <input type="text" id="name" name="name" required />
+          </label>
+          <label>
+            Phone Number
+            <input type="tel" id="phone" name="phone" required />
+          </label>
+          <label>
+            Full Address
+            <textarea id="address" name="address" required></textarea>
+          </label>
+          <label>
+            Product Name
+            <input type="text" id="productName" name="productName" />
+          </label>
+          <label>
+            Quantity
+            <input type="number" id="quantity" name="quantity" min="1" value="1" />
+          </label>
+          <label>
+            Additional Notes
+            <textarea id="notes" name="notes" rows="3"></textarea>
+          </label>
+          <div class="modal-actions">
+            <button class="btn btn-secondary cancel-btn" type="button">Cancel</button>
+            <button class="btn btn-primary" type="submit">Submit Order</button>
+          </div>
+        </form>
+      </div>
+    </div>
+
+    <div class="modal success-modal" id="successModal" aria-hidden="true">
+      <div class="modal-dialog success-dialog">
+        <div class="success-icon">✓</div>
+        <h3>Thank you!</h3>
+        <p>Your order has been received successfully. Palli Rong will contact you shortly.</p>
+        <button class="btn btn-primary" type="button" id="closeSuccess">Close</button>
+      </div>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>
